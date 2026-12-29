@@ -30,14 +30,16 @@ async function checkPage(path, width) {
     const home = path === "/";
     if (home) {
       const reviews = page.locator("#reviews article");
-      assert.equal(await reviews.count(), 11);
-      assert.equal(await reviews.locator("h4").count(), 3);
-      assert.equal(await reviews.locator("h3").count(), 8);
+      assert.equal(await reviews.count(), 6);
+      assert.equal(await reviews.locator("h4").count(), 6);
+      assert.equal(await reviews.locator("h3").count(), 6);
       assert.equal(
         await page.locator("#reviews .subhead").textContent(),
         "Testimonials",
       );
-      assert.match(await reviews.first().innerText(), /Daniel Seno/);
+      assert.match(await reviews.first().innerText(), /Michael Bennett/);
+      assert.match(await reviews.last().innerText(), /Olivia Carter/);
+      assert.ok(await page.locator("#reviews-notice").isVisible());
       assert.ok(await reviews.first().isVisible());
       assert.equal(await page.locator('footer a[href="/#reviews"]').count(), 1);
       await page.waitForSelector(".mobilePackages.owl-loaded", {

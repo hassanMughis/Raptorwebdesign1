@@ -30,6 +30,10 @@ export default function Testimonials() {
             <h2 className="heading" id="reviews-title">
               What Our Customers Have to Say
             </h2>
+            <p className="reviews-notice" id="reviews-notice">
+              Sample testimonials &bull; Fictional attributions &bull; For
+              mockups only
+            </p>
           </div>
           <div className="reviews-controls">
             {[-1, 1].map((direction) => (
@@ -58,14 +62,15 @@ export default function Testimonials() {
           ref={track}
           tabIndex={0}
           role="group"
-          aria-label="Customer reviews"
+          aria-label="Sample testimonials"
+          aria-describedby="reviews-notice"
         >
           {reviews.map(({ author, service, text }) => (
-            <article key={author ?? service} className="info-test">
+            <article key={service} className="info-test">
               <i className="fa-solid fa-quote-right" aria-hidden="true" />
-              {service && <h3>{service}</h3>}
+              <h3>{service}</h3>
               <p>{text}</p>
-              {author && <h4>{author}</h4>}
+              <h4>{author}</h4>
             </article>
           ))}
         </div>

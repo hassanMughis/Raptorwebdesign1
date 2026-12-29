@@ -32,7 +32,7 @@
 .reviews-track {
   display: grid;
   grid-auto-flow: column;
-  align-items: start;
+  align-items: stretch;
   grid-auto-columns: 100%;
   gap: 18px;
   overflow-x: auto;
@@ -43,6 +43,8 @@
 }
 #reviews article {
   scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
   padding: 30px;
   border-radius: 12px;
 }
@@ -61,11 +63,15 @@
   font-size: 16px;
   line-height: 1.6;
 }
-#reviews article:has(h4) {
-  padding-top: 68px;
+#reviews p.reviews-notice {
+  margin-top: 8px;
+  color: var(--deep-blue);
+  font-size: 14px;
+  font-style: italic;
 }
 #reviews h4 {
-  margin-top: 20px;
+  margin-top: auto;
+  padding-top: 20px;
   font-size: 16px;
   font-weight: 700;
   color: var(--deep-blue);
