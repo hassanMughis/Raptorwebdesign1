@@ -6,14 +6,14 @@ export default function DesignFeatures() {
           <div className="col-md-5">
             <div className="info-prog">
               <h2 className="heading">
-                Expert Web Design &amp; Development For A Strong Online Identity
+                Building Websites That Give Your Business a Distinct Identity
               </h2>
               <p>
-                Boost your online presence and reinforce your digital authority
-                with our unique web solutions. Our experienced web designers and
-                developers create everything from minimalist websites to complex
-                e-commerce platforms and multilingual sites, designed to align
-                with your brand's distinctive needs.
+                A good website should reflect what makes your business
+                different. Whether you need a simple informational site, a fully
+                functional online store, or a multilingual platform, our design
+                and development team builds around the way your business
+                operates.
               </p>
               <div className="d-flex gap10 flex-wrap smcenter">
                 <a
@@ -23,14 +23,14 @@ export default function DesignFeatures() {
                   data-fancybox=""
                   data-src="#popupform"
                 >
-                  Activate Your Discount
+                  Claim Your Discount
                 </a>
                 <a
                   href="#"
                   data-chat=""
                   className="btn btn-outline black-out chat"
                 >
-                  Chat with our expert
+                  Speak With Our Experts
                 </a>
               </div>
             </div>
@@ -41,40 +41,41 @@ export default function DesignFeatures() {
                 <div className="col-md-6">
                   <div className="in-prog">
                     <img src="/assets/images/pro1.jpg" alt="" />
-                    <h4>User Friendly Layout</h4>
+                    <h4>Intuitive Website Navigation</h4>
                     <p>
-                      Layouts designed to naturally guide visitors, making their
-                      online interaction smooth and satisfying.
+                      Thoughtfully organized pages help visitors find what they
+                      need without unnecessary clicks or confusion.
                     </p>
                   </div>
                 </div>
                 <div className="col-md-6">
                   <div className="in-prog">
                     <img src="/assets/images/pro2.jpg" alt="" />
-                    <h4>Compelling Content</h4>
+                    <h4>Purposeful Website Content</h4>
                     <p>
-                      Create content that captures attention and drives action,
-                      boosting your brand’s presence.
+                      Clear messaging gives customers a reason to stay,
+                      understand your business, and take action.
                     </p>
                   </div>
                 </div>
                 <div className="col-md-6">
                   <div className="in-prog">
                     <img src="/assets/images/pro3.jpg" alt="" />
-                    <h4>Responsive Websites</h4>
+                    <h4>Device-Friendly Websites</h4>
                     <p>
-                      Ensure your website looks and functions perfectly on every
-                      device, from desktop to mobile.
+                      Give visitors a consistent browsing experience, whether
+                      they’re using a desktop, tablet, or smartphone.
                     </p>
                   </div>
                 </div>
                 <div className="col-md-6">
                   <div className="in-prog">
                     <img src="/assets/images/pro4.jpg" alt="" />
-                    <h4>WordPress CMS</h4>
+                    <h4>WordPress Development</h4>
                     <p>
-                      Unlock the potential of WordPress CMS for a seamless,
-                      user-friendly website that’s easy to update and maintain.
+                      Manage your website confidently with WordPress, making
+                      everyday content updates and page management simple
+                      without relying on developers.
                     </p>
                   </div>
                 </div>

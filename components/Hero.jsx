@@ -9,14 +9,14 @@ export default function Hero() {
             <div className="info-banner">
               <h5>Get Online</h5>
               <h1>
-                {"Get Professional Web Design Services Starting at "}
+                {"Custom Websites Built Around Your Business From "}
                 <span>$199</span>
               </h1>
               <p>
-                At Raptor Web Design, we specialize in creating powerful
-                websites that boost your business. Our services include
-                e-commerce platforms, custom designs, CMS solutions, and portals
-                to enhance your brand’s digital footprint.
+                Your business deserves a website that works as hard as you do.
+                We build online stores, custom websites, content management
+                systems, and web portals with your customers and business goals
+                in mind.
               </p>
               <div className="d-flex gap10 flex-wrap smcenter">
                 <a
@@ -27,14 +27,14 @@ export default function Hero() {
                   data-fancybox=""
                   data-src="#popupform"
                 >
-                  Activate Your Discount
+                  Claim Your Special Offer
                 </a>
                 <a href="#" data-chat="" className="btn btn-outline chat">
-                  Chat with our expert
+                  Talk to a Specialist
                 </a>
               </div>
               <div className="logo-banner">
-                <h4>Technologies we work with</h4>
+                <h4>Technologies Behind Our Work</h4>
                 <img src="/assets/images/banner-brands.png" alt="" />
               </div>
             </div>

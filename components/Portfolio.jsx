@@ -6,11 +6,11 @@ export default function Portfolio() {
         <div className="row">
           <div className="col-md-12">
             <div className="txtwrp">
-              <h1 className="upr-heading wow fadeInDown">Our Portfolio</h1>
+              <h1 className="upr-heading wow fadeInDown">Our Recent Work</h1>
               <p className="main-pera wow fadeInDown">
-                See our expertise in action. Our portfolio showcases stunning
-                e-stores, professional websites, user-friendly mobile apps, and
-                impactful branding.
+                Every project tells a different story. Take a look at the online
+                stores, business websites, mobile applications, and brand
+                identities we’ve created.
               </p>
             </div>
           </div>

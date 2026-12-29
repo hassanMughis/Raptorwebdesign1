@@ -5,7 +5,7 @@ export default function Packages() {
       <div className="container">
         <div className="row">
           <div className="col-md-12">
-            <h2>Our Packages</h2>
+            <h2>Website Packages for Every Business</h2>
             <p>
               At Raptor Web Design, our exceptional team of web designers and
               developers helps us compete with the best. Choose from our
@@ -41,11 +41,11 @@ function PackageCard({ plan }) {
           ))}
         </ul>
         <p className="addontag">
-          <strong>20% more OFF on Next Order</strong>
+          <strong>Additional 20% Off Your Next Order</strong>
         </p>
         <div className="actions">
           <div className="col-md-12">
-            <small className="calltoactn">Speak with us</small>
+            <small className="calltoactn">Talk to Our Team</small>
             <a href="tel:(877)514-4860" className="action-no clearfix pur">
               <span>(877) 514-4860</span>
             </a>
@@ -55,7 +55,7 @@ function PackageCard({ plan }) {
           href={"/packages/" + plan.slug}
           className="bg-transprent grad-btn activate_package mb-3"
         >
-          View Detail
+          Package Details
         </a>
         <a
           data-fancybox=""
@@ -64,7 +64,7 @@ function PackageCard({ plan }) {
           href="#popupform"
           className="various grad-btn activate_package"
         >
-          Start Project
+          Get Started
         </a>
       </div>
     </div>

@@ -38,7 +38,7 @@ export default function ComboPackage() {
               <div className="row">
                 <div className="col-md-12">
                   <div className="cp-holder cp-add-on">
-                    <div className="cp-head">Add on</div>
+                    <div className="cp-head">Additional Features</div>
                     <ul className="cp-list mobilehegit">
                       <Features group={combo.groups.at(-1)} />
                     </ul>
@@ -52,18 +52,18 @@ export default function ComboPackage() {
                       data-src="#popupform"
                       href="#popupform"
                     >
-                      PLACE ORDER NOW
+                      GET STARTED TODAY
                     </a>
                     <a
                       href="/packages/combo_package"
                       className="bg-transprent grad-btn activate_package mb-3"
                     >
-                      View Detail
+                      PACKAGE DETAILS
                     </a>
-                    <p>20% FLAT OFF ON NEXT ORDER</p>
-                    <p>For More Info Speak With Us</p>
+                    <p>Enjoy 20% Off Your Next Order</p>
+                    <p>Need more information? Talk to our team.</p>
                     <a href="tel:(877) 514-4860">
-                      TOLL FREE: <span>(877) 514-4860</span>
+                      Toll-Free: <span>(877) 514-4860</span>
                     </a>
                   </div>
                 </div>

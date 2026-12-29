@@ -11,14 +11,15 @@ export default function FooterCTA() {
       />
       <div className="footer-cta-inner">
         <div className="footer-cta-copy">
-          <span className="footer-cta-eyebrow">Start Your Project</span>
+          <span className="footer-cta-eyebrow">
+            Digital Solutions Built Around Your Business
+          </span>
           <h2>
-            Ready to build a website that drives{" "}
-            <span>stunning results?</span>
+            Your Next Business Milestone{" "}
+            <span>Starts Here</span>
           </h2>
           <p>
-            Partner with Raptor Web Design to launch a fast, custom-crafted
-            website designed to capture attention and convert more customers.
+            Tell us where you want to go, and we’ll help you get there.
           </p>
           <div className="footer-cta-actions">
             <a
@@ -28,11 +29,11 @@ export default function FooterCTA() {
               data-fancybox=""
               data-src="#popupform"
             >
-              Activate Your Discount
+              Claim Your Discount
             </a>
             <a href="tel:(877) 514-4860" className="footer-cta-phone">
               <i className="fa-solid fa-phone"></i>
-              (877) 514-4860
+              Give Us a Call
             </a>
           </div>
         </div>

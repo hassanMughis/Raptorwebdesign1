@@ -11,16 +11,16 @@ export default function WhyChooseUs() {
           <div className="col-md-6 offset-md-1">
             <div className="info-textchoice">
               <h2 className="heading">
-                Lead Your Brand on the <br /> Path to Success
+                Give Your Business the Attention It Deserves
               </h2>
               <h6 className="subhead">
-                Get in touch with our design experts anytime. We're available
-                24/7 to support your needs.
+                Have a project in mind? Our design team is here around the clock
+                to help you get started.
               </h6>
               <ul>
                 <li>
                   <span>
-                    Speak with us{" "}
+                    Talk to Our Team:{" "}
                     <a href="tel:(877) 514-4860" className="">
                       (877) 514-4860
                     </a>
@@ -34,7 +34,7 @@ export default function WhyChooseUs() {
                 data-fancybox=""
                 data-src="#popupform"
               >
-                Activate Your Discount
+                Claim Your Discount
               </a>
             </div>
           </div>
