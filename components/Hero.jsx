@@ -42,8 +42,8 @@ export default function Hero() {
             <div className="mainfrm">
               <div className="form-wrap">
                 <h2>
-                  Submit Your Inquiry &amp; Grab An{" "}
-                  <span>Exclusive Discount</span>
+                  Get a Quote for{" "}
+                  <span>Your Website</span>
                 </h2>
                 <QuoteForm
                   data-noinfo="true"
@@ -60,7 +60,9 @@ export default function Hero() {
                       <input
                         type="text"
                         name="first_name"
-                        placeholder="Enter Name"
+                        aria-label="Your name"
+                        placeholder="Your name"
+                        autoComplete="name"
                         className="required"
                         required
                       />
@@ -71,7 +73,9 @@ export default function Hero() {
                       <input
                         type="email"
                         name="email"
-                        placeholder="Enter Your Email"
+                        aria-label="Email address"
+                        placeholder="Your email address"
+                        autoComplete="email"
                         className="required"
                         required
                       />
@@ -80,11 +84,13 @@ export default function Hero() {
                   <div className="col-md-12">
                     <div className="bnr-inpfild brn-numberfild">
                       <input
-                        type="text"
+                        type="tel"
                         name="phone_number"
                         id="phone-coun"
                         className="phone-country masking contact phoneNum"
-                        placeholder="Phone*"
+                        aria-label="Phone number"
+                        placeholder="Best number to reach you"
+                        autoComplete="tel"
                         required
                       />
                     </div>
@@ -93,7 +99,8 @@ export default function Hero() {
                     <div className="bnr-inpfild">
                       <textarea
                         name="message"
-                        placeholder="To help us understand better, enter a brief description about your project."
+                        aria-label="Website goals (optional)"
+                        placeholder="What do you need on your site, like online booking or a store? (Optional)"
                       ></textarea>
                     </div>
                   </div>
@@ -101,7 +108,7 @@ export default function Hero() {
                     <div className="bnr-inpfild">
                       <input
                         type="submit"
-                        defaultValue="Let&#x27;s get Started"
+                        value="Request My Quote"
                       />
                     </div>
                   </div>

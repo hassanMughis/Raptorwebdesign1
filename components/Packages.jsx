@@ -21,7 +21,7 @@ function PackageCard({ plan }) {
   return (
     <div className="col-md-4">
       <div className="package-card">
-        <h2>{plan.name}</h2>
+        <h2>{plan.name.replace(/ Package$/, "")}</h2>
         <p>{plan.description}</p>
         <div className="pricebox">
           <sup>$</sup> <h3>{plan.price.slice(1)}</h3>{" "}

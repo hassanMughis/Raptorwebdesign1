@@ -28,6 +28,9 @@ export default function Footer() {
                 <a href="/#packages">Packages</a>
               </li>
               <li>
+                <a href="/#reviews">Reviews</a>
+              </li>
+              <li>
                 <a
                   href="#popupform"
                   className="various"

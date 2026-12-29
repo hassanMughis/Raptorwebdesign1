@@ -5,6 +5,7 @@ import Portfolio from "../components/Portfolio";
 import ComboPackage from "../components/ComboPackage";
 import DesignFeatures from "../components/DesignFeatures";
 import WhyChooseUs from "../components/WhyChooseUs";
+import Testimonials from "../components/Testimonials";
 import CallToAction from "../components/CallToAction";
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
       <DesignFeatures />
       <WhyChooseUs />
       <CallToAction />
+      <Testimonials />
     </SiteLayout>
   );
 }
