@@ -1,0 +1,66 @@
+#myHeader {
+  --header-motion: 320ms cubic-bezier(0.4, 0, 0.2, 1);
+  top: 0;
+  transition: padding var(--header-motion);
+}
+
+#myHeader .logo img {
+  transition: max-width var(--header-motion);
+}
+
+/* A gradient cannot transition directly from background-image: none. */
+#myHeader .mobile-num {
+  position: relative;
+  isolation: isolate;
+}
+
+#myHeader::before,
+#myHeader .mobile-num::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--header-motion);
+}
+
+#myHeader.sticky::before,
+#myHeader.sticky .mobile-num::before {
+  opacity: 1;
+}
+
+@media (max-width: 991px) {
+  /* Collapse the row continuously instead of switching display to none. */
+  #myHeader .logohere {
+    display: grid;
+    grid-template-rows: 1fr;
+    transition:
+      grid-template-rows var(--header-motion),
+      padding var(--header-motion),
+      opacity var(--header-motion),
+      visibility var(--header-motion);
+  }
+
+  #myHeader .logohere > .row {
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  #myHeader.sticky .logohere {
+    grid-template-rows: 0fr;
+    padding-block: 0;
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  #myHeader.sticky .logo img {
+    max-width: 200px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #myHeader {
+    --header-motion: 0s;
+  }
+}

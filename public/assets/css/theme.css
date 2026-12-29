@@ -1,0 +1,209 @@
+:root {
+  --navy: #00042a;
+  --purple: #240449;
+  --action: linear-gradient(191deg, #009afd, #9536e5 97%);
+  --panel: linear-gradient(32deg, #eff9ff, white 42%, #dde8f6);
+  --banner-colors:
+    radial-gradient(
+      52% 76% at 100% 0% in oklab,
+      rgb(49 211 240 / 74%),
+      transparent
+    ),
+    radial-gradient(55% 84% at 0% 76% in oklab, #19679c, transparent 90%),
+    linear-gradient(
+      90deg in oklab,
+      #240449 24%,
+      rgb(36 4 73 / 95%) 33%,
+      rgb(36 4 73 / 76%) 48%,
+      rgb(36 4 73 / 43%) 68%,
+      rgb(29 8 45 / 28%)
+    );
+  --deep-blue: #1b2c5c;
+  --sky: #01afe9;
+  --accent-gradient: linear-gradient(90deg, #b8dcff 0%, #98b4ff 50%, #a56eff 100%);
+  --cyan: #9eb4ff;
+  --ice: #f3fafd;
+}
+
+
+section.packages,
+.our-cta .row,
+.our-testimonial,
+.form-wrap,
+.popupform,
+.banner-form,
+.info-choice,
+section.thankyou-banner-sec + .container .package-card {
+  background-color: var(--ice);
+}
+
+section.packages .package-card,
+.info-test,
+.bnr-inpfild input:not([type="submit"]),
+.bnr-inpfild textarea {
+  background-color: white;
+}
+
+section.packages [class^="col-md-4"] > div:hover,
+.info-test:hover,
+.popup-content h2 span,
+.bnr-inpfild [type="submit"]:hover,
+section.packages a.grad-btn:not(.bg-transprent):hover {
+  background-color: var(--deep-blue);
+}
+
+.cp-heading {
+  background-image: var(--accent-gradient);
+}
+
+.btn-blue,
+.popup-content input[type="submit"],
+.floatbutton .clickbutton,
+.btns_wrap .call_wrap,
+.btns_wrap .chat_wrap,
+.cp-buy-pack .order,
+.bnr-inpfild [type="submit"],
+.ban-form input[type="submit"],
+section.packages a.grad-btn:not(.bg-transprent),
+.btn-brand {
+  background-color: var(--deep-blue) !important;
+  background-image: var(--action) !important;
+  color: white !important;
+}
+
+body::-webkit-scrollbar-thumb,
+.style-14::-webkit-scrollbar-thumb,
+ul.list-group::-webkit-scrollbar-thumb,
+.mainscroller::-webkit-scrollbar-thumb,
+.cp-list::-webkit-scrollbar-thumb {
+  background-color: var(--sky);
+}
+
+/* Blend the site's artwork over the palette without moving or resizing it. */
+section.thankyou-banner-sec,
+.cp-two-col {
+  background-color: var(--purple);
+  background-image:
+    var(--banner-colors), linear-gradient(180deg, #080c28, var(--purple));
+}
+.main-banner {
+  background-color: var(--purple);
+  background-image: url(../images/hero-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.main-banner::after {
+  content: none;
+  background-image: none;
+  mix-blend-mode: normal;
+}
+/* Shared header, including the compact contact bar after scrolling. */
+header,
+header.sticky,
+header .mobile-num {
+  background-color: transparent;
+  background-image: none;
+}
+header::before {
+  background-color: var(--deep-blue);
+  background-image: linear-gradient(105deg, #36218a 0%, #155399 57%, #087ba9 100%);
+}
+header .mobile-num::before {
+  background-color: var(--deep-blue);
+  background-image: linear-gradient(105deg, #273574, #075d98);
+}
+header .iconsBoxs li a > i,
+header .mobile-num a > i {
+  background-color: transparent;
+  background-image: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+header ul.head-ul li a:hover,
+header .mobile-num a:hover {
+  background-image: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+}
+.form-wrap,
+.banner-form,
+.popupform {
+  background-image: var(--panel);
+}
+.form-wrap h2,
+.banner-form h3,
+.popup-content h2,
+.popup-content h3,
+section.packages h2,
+h2.heading,
+.section-title {
+  color: var(--deep-blue);
+}
+.form-wrap h2 span,
+.popup-content h3 span,
+.check {
+  color: #3b7bce;
+}
+.info-banner > h1 > span,
+.cp-area .cp-head,
+.cp-total .ryt-side strong,
+.cp-list li::before,
+.info-test i {
+  background-image: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+footer h2.heading,
+.btns_wrap a span,
+.btns_wrap a span.icoo,
+.portfoliowrp .txtwrp :is(h1, p) {
+  color: white !important;
+}
+.portfoliowrp {
+  background-color: var(--purple);
+  background-image: radial-gradient(
+    ellipse at top left,
+    #19679c,
+    transparent 58%
+  );
+}
+section.packages a.grad-btn,
+.cp-two-col .grad-btn {
+  border-color: #3b7bce;
+}
+body .btn-blue:hover,
+.btn-brand:hover,
+.bnr-inpfild input[type="submit"]:hover,
+section.packages a.grad-btn:not(.bg-transprent):hover,
+a.btn.btn-outline.chat:hover,
+a.btn.btn-outline.black-out:hover,
+a.btn-1.goback,
+a.btn-1.goback:hover {
+  background-color: var(--deep-blue) !important;
+  background-image: linear-gradient(
+    90deg,
+    #7020cf,
+    #2845cc 52%,
+    #007ebc
+  ) !important;
+  border-color: transparent !important;
+  color: white !important;
+}
+
+.package-card.shadow h2,
+.package-card.shadow p,
+.mainscroller .list-group-item,
+.mainscroller h4 {
+  color: var(--deep-blue);
+}
+.package-card.shadow .pricebox h3,
+section.packages [class^="col-md-4"] > div:not(:hover) .pricebox :is(sup, h3) {
+  color: #3b7bce;
+}
+section.packages [class^="col-md-4"] > div ul li:before {
+  color: var(--sky);
+}

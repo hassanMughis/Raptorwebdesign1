@@ -1,0 +1,19 @@
+@font-face {
+  font-family: Onest;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("@fontsource-variable/onest/files/onest-latin-wght-normal.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Open Sans";
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("@fontsource-variable/open-sans/files/open-sans-latin-wght-normal.woff2")
+    format("woff2");
+}
+@media (max-width: 767px) {
+  .portfoliowrp .desktopPackagess .port-box ul li:nth-child(n + 6) {
+    display: none;
+  }
+}

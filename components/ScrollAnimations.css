@@ -1,0 +1,78 @@
+.sr-item {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--sr-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.sr-item.sr-left {
+  transform: translateX(-32px);
+}
+
+.sr-item.sr-right {
+  transform: translateX(32px);
+}
+
+.sr-item.sr-zoom {
+  transform: translateY(18px) scale(0.95);
+}
+
+.sr-item.sr-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Keep hero visible smoothly right on load */
+.main-banner .info-banner,
+.main-banner .mainfrm {
+  animation: srHeroIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.main-banner .mainfrm {
+  animation-delay: 120ms;
+}
+
+@keyframes srHeroIn {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Subtle top scroll progress bar */
+.sr-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, #b8dcff 0%, #98b4ff 50%, #a56eff 100%);
+  z-index: 9999;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sr-item {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .main-banner .info-banner,
+  .main-banner .mainfrm {
+    animation: none !important;
+  }
+
+  .sr-progress {
+    display: none;
+  }
+}
