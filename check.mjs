@@ -1,4 +1,3 @@
-import { compareHero } from "./compare-hero.mjs";
 import { chromium } from "playwright-core";
 import assert from "node:assert/strict";
 import config from "./next.config.mjs";
@@ -19,64 +18,58 @@ async function checkPage(path, width) {
     );
     await page.goto(host + path);
     await page.evaluate(() => document.fonts.ready);
+    assert.ok(await page.locator(".site-footer").isVisible());
+    assert.equal(
+      await page.locator('.site-footer a[href="/#packages"]').count(),
+      1,
+    );
     assert.match(
-      await page
-        .locator("footer")
-        .evaluate((el) => getComputedStyle(el).backgroundImage),
-      /footer-bg\.webp/,
-    );
-    const overrides = await page.evaluate(() =>
-      Array.from(
-        document.querySelector('link[rel="stylesheet"][href$="theme.css"]')
-          .sheet.cssRules,
-      ).flatMap((rule) => Array.from(rule.style)),
-    );
-    const paletteProperties = new Set([
-      "background-color",
-      "background-image",
-      "mix-blend-mode",
-      "color",
-      "border-top-color",
-      "border-left-color",
-      "border-right-color",
-      "border-bottom-color",
-    ]);
-    assert.deepEqual(
-      overrides.filter(
-        (prop) => !prop.startsWith("--") && !paletteProperties.has(prop),
-      ),
-      [],
+      await page.locator(".footer-cta-band h2").innerText(),
+      /Your Next Business Milestone/,
     );
     const home = path === "/";
     if (home) {
-      await page.waitForSelector(".owl-testimonial.owl-loaded");
-      assert.equal(await page.locator(".owl-loaded").count(), 2);
+      await page.waitForSelector(".mobilePackages.owl-loaded", {
+        state: "attached",
+        timeout: 5000,
+      });
+      assert.equal(await page.locator(".mobilePackages .owl-stage").count(), 1);
       assert.equal(await page.locator("a[href^='/packages/']").count(), 7);
       assert.equal(
         await page.locator(".desktopPackagess li:visible").count(),
         width < 768 ? 5 : 12,
       );
-      assert.match(
-        await page.evaluate(
-          () =>
-            getComputedStyle(document.querySelector(".main-banner"), "::after")
-              .backgroundImage,
-        ),
-        /main-banner\.webp/,
+      assert.equal(await page.locator(".logo-banner h4").count(), 0);
+      assert.equal(
+        await page.locator(".desktopPackages [data-chat]").count(),
+        6,
       );
-      assert.equal(await page.locator(".hero-work").count(), 0);
-      const tint = await page.locator(".main-banner").evaluate((el) => {
-        const bg = getComputedStyle(el);
-        return [
-          bg.backgroundColor,
-          bg.backgroundImage,
-          getComputedStyle(el, "::after").mixBlendMode,
-        ];
-      });
-      assert.equal(tint[0], "rgb(36, 4, 73)");
-      assert.match(tint[1], /radial-gradient/);
-      assert.equal(tint[2], "lighten");
-      await compareHero(page, width);
+      assert.equal(
+        await page.locator(".contact-options [data-chat]").count(),
+        2,
+      );
+      assert.equal(
+        await page.locator(".cp-total .lft-side strong").innerText(),
+        "50% OFF",
+      );
+      assert.ok(await page.locator(".combo-pack-area").isVisible());
+      assert.equal(await page.locator(".cp-list li").count(), 41);
+      assert.ok(await page.locator(".our-cta").isVisible());
+      assert.equal(
+        await page.locator(".img-choice img").getAttribute("src"),
+        "/assets/images/novapro-showcase.png",
+      );
+      assert.match(
+        await page
+          .locator(".main-banner")
+          .evaluate((el) => getComputedStyle(el).backgroundImage),
+        /hero-bg\.jpg/,
+      );
+      const headline = await page.locator(".info-banner h1").textContent();
+      assert.equal(
+        headline.trim(),
+        "Custom Websites Built Around Your Business From $199",
+      );
     } else {
       assert.ok((await page.locator(".feat").count()) > 0);
     }

@@ -39,7 +39,7 @@ function FeatureGroup({ group: { title, features } }) {
       {title && (
         <h4
           className={
-            title === "Add-on Services" ? "mb-2" : "mb-2 display-6 ftbold"
+            title === "Additional Features" ? "mb-2" : "mb-2 display-6 ftbold"
           }
         >
           {title}

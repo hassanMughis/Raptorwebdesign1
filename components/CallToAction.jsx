@@ -1,3 +1,5 @@
+import ContactOptions from "./ContactOptions";
+
 export default function CallToAction() {
   return (
     <section className="our-cta">
@@ -6,26 +8,14 @@ export default function CallToAction() {
           <div className="col-md-8">
             <div className="info-cta">
               <h6 className="subhead">
-                Comprehensive Digital Solutions for Every Client
+                Digital Solutions Built Around Your Business
               </h6>
               <h2 className="heading">
-                Raptor Web Design helps advance your business through expert
-                design
+                Give Your Business a Digital Presence That Reflects Its True
+                Potential
               </h2>
-              <p>
-                Our consultants are available 24/7. Contact us anytime for
-                support.
-              </p>
-              <ul>
-                <li>
-                  <span>
-                    Speak with us{" "}
-                    <a href="tel:(877) 514-4860" className="">
-                      (877) 514-4860
-                    </a>
-                  </span>
-                </li>
-              </ul>
+              <p>Our team is available 24/7 to discuss your next project.</p>
+              <ContactOptions />
               <a
                 href="#popupform"
                 className="btn btn-blue various"
@@ -33,7 +23,7 @@ export default function CallToAction() {
                 name="199"
                 data-src="#popupform"
               >
-                Activate Your Discount
+                Claim Your Discount
               </a>
             </div>
           </div>

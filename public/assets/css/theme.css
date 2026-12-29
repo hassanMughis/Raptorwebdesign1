@@ -227,3 +227,39 @@ section.packages [class^="col-md-4"] > div:not(:hover) .pricebox :is(sup, h3) {
 section.packages [class^="col-md-4"] > div ul li:before {
   color: var(--sky);
 }
+
+/* Allow the document's contact options and offer to fit narrow screens. */
+#packages { scroll-margin-top: 90px; }
+#packages .actions { flex-wrap: wrap; }
+#packages .actions .col-6 { min-width: 130px; flex: 1 1 130px; padding-inline: 3px; }
+#packages .actions a { display: block; }
+#packages .actions .calltoactn { display: block; }
+.contact-options { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.info-cta .contact-options { justify-content: center; }
+.info-cta .contact-options li:first-child { margin-right: 0; }
+.contact-options a { white-space: nowrap; }
+.cp-total .lft-side strong { color: white; }
+.our-choice .img-choice img { width: 100%; height: auto; }
+@media (max-width: 991px) {
+  .info-textchoice .contact-options { justify-content: center; }
+  .combo-pack-area { display: block; width: 92%; margin: 48px auto 24px; }
+  .combo-pack-area .cp-heading img { display: none; }
+  .combo-pack-area .cp-area > .row > div { flex: 0 0 100%; max-width: 100%; }
+  .combo-pack-area .cp-area .col-md-4 { flex: 0 0 50%; max-width: 50%; }
+  .combo-pack-area .cp-list { height: auto; }
+  .combo-pack-area .cp-total .lft-side { justify-content: center; }
+  .combo-pack-area .cp-total .lft-side strong { margin: 0; }
+}
+@media (max-width: 600px) {
+  .combo-pack-area .cp-area .col-md-4 { flex-basis: 100%; max-width: 100%; }
+  .combo-pack-area .cp-heading { padding-inline: 12px; }
+}
+.combo-pack-area .cp-area .row { align-items: flex-start; }
+.combo-pack-area .cp-list { height: auto; }
+.combo-pack-area .cp-buy-pack p { color: #e0e8ff; font-size: 14px; }
+@media (min-width: 768px) and (max-width: 991px) {
+  #packages .desktopPackages > .col-md-4 { flex: 0 0 50%; max-width: 50%; }
+}
+@media (min-width: 992px) {
+  .our-choice .info-textchoice { padding-right: 46px; }
+}

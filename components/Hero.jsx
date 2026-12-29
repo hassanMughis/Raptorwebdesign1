@@ -34,7 +34,6 @@ export default function Hero() {
                 </a>
               </div>
               <div className="logo-banner">
-                <h4>Technologies Behind Our Work</h4>
                 <img src="/assets/images/banner-brands.png" alt="" />
               </div>
             </div>

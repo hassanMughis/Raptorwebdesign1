@@ -4,14 +4,14 @@ export default function ComboPackage() {
     <div className="combo-pack-area">
       <div className="cp-heading">
         <h4>{combo.name}</h4>
-        <img src="/assets/images/mega-badge.png" alt="mega" />
+        <img src="/assets/images/mega-badge.png" alt="" />
       </div>
       <div className="cp-two-col">
         <div className="cp-total">
           <div className="row">
             <div className="col-md-6 lft-side">
-              <img src="/assets/images/p-img-4.png" alt="mega" />
-              <strong></strong>
+              <img src="/assets/images/p-img-4.png" alt="" />
+              <strong>{combo.description}</strong>
             </div>
             <div className="col-md-6 ryt-side">
               <strong>{combo.price}</strong> <del>{combo.originalPrice}</del>
@@ -38,7 +38,7 @@ export default function ComboPackage() {
               <div className="row">
                 <div className="col-md-12">
                   <div className="cp-holder cp-add-on">
-                    <div className="cp-head">Additional Features</div>
+                    <div className="cp-head">{combo.groups.at(-1).title}</div>
                     <ul className="cp-list mobilehegit">
                       <Features group={combo.groups.at(-1)} />
                     </ul>
@@ -47,7 +47,8 @@ export default function ComboPackage() {
                 <div className="col-md-12">
                   <div className="cp-holder cp-buy-pack">
                     <a
-                      className="order"
+                      className="order various"
+                      title={combo.name + " (" + combo.price + ")"}
                       data-fancybox=""
                       data-src="#popupform"
                       href="#popupform"

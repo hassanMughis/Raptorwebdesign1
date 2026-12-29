@@ -1,16 +1,11 @@
 import { packages } from "../data/packages";
 export default function Packages() {
   return (
-    <section className="packages">
+    <section className="packages" id="packages">
       <div className="container">
         <div className="row">
           <div className="col-md-12">
             <h2>Website Packages for Every Business</h2>
-            <p>
-              At Raptor Web Design, our exceptional team of web designers and
-              developers helps us compete with the best. Choose from our
-              affordable packages for top-notch website solutions.
-            </p>
           </div>
         </div>
         <div className="row desktopPackages">
@@ -44,10 +39,16 @@ function PackageCard({ plan }) {
           <strong>Additional 20% Off Your Next Order</strong>
         </p>
         <div className="actions">
-          <div className="col-md-12">
+          <div className="col-6">
             <small className="calltoactn">Talk to Our Team</small>
             <a href="tel:(877)514-4860" className="action-no clearfix pur">
               <span>(877) 514-4860</span>
+            </a>
+          </div>
+          <div className="col-6">
+            <small className="calltoactn">Have a Question?</small>
+            <a href="#" data-chat="" className="chat">
+              <span>Chat With Us</span>
             </a>
           </div>
         </div>

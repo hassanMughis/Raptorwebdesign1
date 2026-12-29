@@ -11,15 +11,12 @@ export default function FooterCTA() {
       />
       <div className="footer-cta-inner">
         <div className="footer-cta-copy">
-          <span className="footer-cta-eyebrow">
-            Digital Solutions Built Around Your Business
-          </span>
           <h2>
             Your Next Business Milestone{" "}
             <span>Starts Here</span>
           </h2>
           <p>
-            Tell us where you want to go, and we’ll help you get there.
+            Tell us where you want to go, and we'll help you get there.
           </p>
           <div className="footer-cta-actions">
             <a

@@ -76,3 +76,9 @@
     display: none;
   }
 }
+
+/* Clip the reveal offset to its section while the content slides in. */
+.our-progress,
+.our-choice {
+  overflow-x: clip;
+}

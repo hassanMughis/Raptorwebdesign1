@@ -64,7 +64,7 @@ export default function DesignFeatures() {
                     <h4>Device-Friendly Websites</h4>
                     <p>
                       Give visitors a consistent browsing experience, whether
-                      they’re using a desktop, tablet, or smartphone.
+                      they're using a desktop, tablet, or smartphone.
                     </p>
                   </div>
                 </div>

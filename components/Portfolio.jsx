@@ -10,7 +10,7 @@ export default function Portfolio() {
               <p className="main-pera wow fadeInDown">
                 Every project tells a different story. Take a look at the online
                 stores, business websites, mobile applications, and brand
-                identities we’ve created.
+                identities we've created.
               </p>
             </div>
           </div>

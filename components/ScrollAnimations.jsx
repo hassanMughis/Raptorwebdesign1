@@ -14,6 +14,7 @@ const REVEAL_GROUPS = [
   { selector: ".our-progress .info-prog2", variant: "sr-right" },
   { selector: ".our-choice .img-choice", variant: "sr-left" },
   { selector: ".our-choice .info-textchoice", variant: "sr-right" },
+  { selector: ".our-cta .info-cta" },
   { selector: ".footer-cta-copy", variant: "sr-left" },
   { selector: ".site-footer-grid > *", variant: "sr-zoom", stagger: 80 },
 ];

@@ -25,7 +25,7 @@ export default function Footer() {
                 <a href="/">Home</a>
               </li>
               <li>
-                <a href="/package">Packages</a>
+                <a href="/#packages">Packages</a>
               </li>
               <li>
                 <a
