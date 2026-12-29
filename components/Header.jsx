@@ -34,9 +34,9 @@ export default function Header() {
                 </a>
               </li>{" "}
               <li>
-                <a href="mailto:support@webdesigntorque.com" className="">
+                <a href="mailto:support@raptorwebdesign.com" className="">
                   <i className="fa-solid fa-envelope"></i>{" "}
-                  support@webdesigntorque.com
+                  support@raptorwebdesign.com
                 </a>
               </li>{" "}
               <li>

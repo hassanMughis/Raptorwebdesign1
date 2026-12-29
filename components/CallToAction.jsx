@@ -9,7 +9,7 @@ export default function CallToAction() {
                 Comprehensive Digital Solutions for Every Client
               </h6>
               <h2 className="heading">
-                Web Design Torque helps advance your business through expert
+                Raptor Web Design helps advance your business through expert
                 design
               </h2>
               <p>

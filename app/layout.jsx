@@ -3,7 +3,7 @@ import "./fonts.css";
 
 export const metadata = {
   title:
-    "Web Design Torque | Professional Website Design Services | (877) 514-4860",
+    "Raptor Web Design | Professional Website Design Services | (877) 514-4860",
   icons: { icon: "/assets/images/raptor-favicon.svg" },
 };
 export const viewport = {

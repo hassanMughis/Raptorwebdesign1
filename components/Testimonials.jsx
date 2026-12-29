@@ -10,7 +10,7 @@ export default function Testimonials() {
           <div className="item active">
             <div className="info-test">
               <p>
-                The web portal developed by Web Design Torque has revolutionized
+                The web portal developed by Raptor Web Design has revolutionized
                 our audience engagement. Their innovative features and intuitive
                 design have greatly improved user interaction and retention.
                 Their dedication to our vision ensured a smooth and enjoyable
@@ -47,7 +47,7 @@ export default function Testimonials() {
           <div className="item">
             <div className="info-test">
               <p>
-                Web Design Torque went above and beyond! They crafted a visually
+                Raptor Web Design went above and beyond! They crafted a visually
                 impressive website that perfectly reflects our brand identity.
                 The seamless user experience has significantly enhanced our
                 online visibility. We’re delighted with the results and highly

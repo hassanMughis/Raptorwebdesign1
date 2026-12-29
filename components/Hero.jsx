@@ -13,7 +13,7 @@ export default function Hero() {
                 <span>$199</span>
               </h1>
               <p>
-                At Web Design Torque, we specialize in creating powerful
+                At Raptor Web Design, we specialize in creating powerful
                 websites that boost your business. Our services include
                 e-commerce platforms, custom designs, CMS solutions, and portals
                 to enhance your brand’s digital footprint.

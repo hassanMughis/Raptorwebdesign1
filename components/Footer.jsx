@@ -87,7 +87,7 @@ export default function Footer() {
             </div>
             <div className="col-md-8">
               <p className="text-md-right text-center">
-                Copyright © 2026 Web Design Torque. All rights reserved
+                Copyright © 2026 Raptor Web Design. All rights reserved
               </p>
             </div>
           </div>

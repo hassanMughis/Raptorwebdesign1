@@ -7,7 +7,7 @@ export default function Packages() {
           <div className="col-md-12">
             <h2>Our Packages</h2>
             <p>
-              At Web Design Torque, our exceptional team of web designers and
+              At Raptor Web Design, our exceptional team of web designers and
               developers helps us compete with the best. Choose from our
               affordable packages for top-notch website solutions.
             </p>
