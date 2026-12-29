@@ -1,96 +1,106 @@
-import QuoteForm from "./QuoteForm";
+import "./Footer.css";
 
 export default function Footer() {
   return (
-    <footer>
-      <div className="container">
-        <div className="row">
-          <div className="col-lg-6 offset-lg-1 col-12">
-            <h2 className="heading">
-              Take your business to <br /> new heights!
-            </h2>
-            <h6 className="subhead">
-              Our expert team delivers tailored strategies designed to drive
-              growth and achieve success.
-            </h6>
-            <ul className="foot-cont">
+    <footer className="site-footer">
+      <div className="site-footer-inner">
+        <div className="site-footer-grid">
+          <div className="site-footer-brand">
+            <a href="/" aria-label="Raptor Web Design home">
+              <img
+                src="/assets/images/raptor-logo.svg"
+                alt="Raptor Web Design"
+              />
+            </a>
+            <p>
+              Custom websites, e-commerce platforms, and digital experiences
+              crafted to elevate your brand and accelerate growth.
+            </p>
+          </div>
+
+          <div className="site-footer-col">
+            <h4>Explore</h4>
+            <ul className="site-footer-links">
               <li>
-                Speak with us{" "}
-                <a href="tel:(877) 514-4860" className="">
+                <a href="/">Home</a>
+              </li>
+              <li>
+                <a href="/package">Packages</a>
+              </li>
+              <li>
+                <a
+                  href="#popupform"
+                  className="various"
+                  data-fancybox=""
+                  data-src="#popupform"
+                >
+                  Request a Quote
+                </a>
+              </li>
+              <li>
+                <a href="#" data-chat="" className="chat">
+                  Live Support
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div className="site-footer-col">
+            <h4>Services</h4>
+            <ul className="site-footer-links">
+              <li>
+                <span>Custom Web Design</span>
+              </li>
+              <li>
+                <span>E-Commerce Stores</span>
+              </li>
+              <li>
+                <span>CMS Development</span>
+              </li>
+              <li>
+                <span>Brand Identity</span>
+              </li>
+            </ul>
+          </div>
+
+          <div className="site-footer-col">
+            <h4>Get in Touch</h4>
+            <ul className="site-footer-links site-footer-contact">
+              <li>
+                <a href="tel:(877) 514-4860">
+                  <i className="fa-solid fa-phone"></i>
                   (877) 514-4860
                 </a>
-              </li>{" "}
-              <span className="text-center"> or </span>{" "}
+              </li>
               <li>
-                Want to discuss?{" "}
-                <a href="#" data-chat="" className="">
-                  Live Chat Now
+                <a href="tel:(323) 538-5971">
+                  <i className="fa-solid fa-phone"></i>
+                  (323) 538-5971
                 </a>
               </li>
-            </ul>
-            <ul className="foot-cont foot-address">
               <li>
-                Address{" "}
-                <a>2445 Augustine Dr , Santa Clara, CA 95054, United States</a>
+                <a href="mailto:support@raptorwebdesign.com">
+                  <i className="fa-solid fa-envelope"></i>
+                  support@raptorwebdesign.com
+                </a>
+              </li>
+              <li>
+                <span>
+                  <i className="fa-solid fa-location-dot"></i>
+                  2445 Augustine Dr, Santa Clara, CA 95054, United States
+                </span>
               </li>
             </ul>
-            <div className="links_pr">
-              <img src="/assets/images/copy-brand.png" alt="" />
-            </div>
-          </div>
-          <div className="col-lg-4 col-12">
-            <QuoteForm className="ftr-form form-get-quote">
-              <input
-                type="text"
-                className="required form-control"
-                required
-                name="first_name"
-                aria-required="true"
-                placeholder="Name"
-              />
-              <input
-                type="email"
-                className="required email form-control"
-                required
-                name="email"
-                aria-required="true"
-                placeholder="Email"
-              />
-              <input
-                type="text"
-                className="required number form-control phoneNum"
-                minLength="10"
-                required
-                name="phone_number"
-                aria-required="true"
-                placeholder="Phone"
-              />
-              <textarea
-                name="message"
-                className="required form-control"
-                required
-                aria-required="true"
-                placeholder="To help us understand better, enter a brief description about your project."
-              ></textarea>
-              <button type="submit" className="btn btn-blue various">
-                Activate Your Discount
-              </button>
-            </QuoteForm>
           </div>
         </div>
-      </div>
-      <div className="copy">
-        <div className="container">
-          <div className="row">
-            <div className="col-md-3 offset-md-1">
-              <img src="/assets/images/pay.png" alt="" />
-            </div>
-            <div className="col-md-8">
-              <p className="text-md-right text-center">
-                Copyright © 2026 Raptor Web Design. All rights reserved
-              </p>
-            </div>
+
+        <div className="site-footer-bottom">
+          <div className="site-footer-bottom-pay">
+            <img src="/assets/images/pay.png" alt="Accepted payment methods" />
           </div>
+          <p className="site-footer-copyright">
+            Copyright © 2026 Raptor Web Design. All rights reserved.
+          </p>
         </div>
       </div>
     </footer>

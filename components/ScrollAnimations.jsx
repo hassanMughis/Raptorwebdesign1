@@ -14,11 +14,8 @@ const REVEAL_GROUPS = [
   { selector: ".our-progress .info-prog2", variant: "sr-right" },
   { selector: ".our-choice .img-choice", variant: "sr-left" },
   { selector: ".our-choice .info-textchoice", variant: "sr-right" },
-  { selector: ".our-cta .row", variant: "sr-zoom" },
-  { selector: ".our-testimonial h2.heading, .our-testimonial .head" },
-  { selector: ".our-testimonial .info-test", variant: "sr-zoom", stagger: 90 },
-  { selector: "footer .col-lg-6", variant: "sr-left" },
-  { selector: "footer .col-lg-4", variant: "sr-right" },
+  { selector: ".footer-cta-copy", variant: "sr-left" },
+  { selector: ".site-footer-grid > *", variant: "sr-zoom", stagger: 80 },
 ];
 
 export default function ScrollAnimations() {

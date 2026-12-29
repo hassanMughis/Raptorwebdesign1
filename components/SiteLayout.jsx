@@ -1,4 +1,5 @@
 import Header from "./Header";
+import FooterCTA from "./FooterCTA";
 import Footer from "./Footer";
 import FloatingContact from "./FloatingContact";
 import DiscountPopup from "./DiscountPopup";
@@ -10,6 +11,7 @@ export default function SiteLayout({ children }) {
     <>
       <Header />
       {children}
+      <FooterCTA />
       <Footer />
       <FloatingContact />
       <DiscountPopup />

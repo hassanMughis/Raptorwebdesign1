@@ -44,16 +44,10 @@ function PackageCard({ plan }) {
           <strong>20% more OFF on Next Order</strong>
         </p>
         <div className="actions">
-          <div className="col-md-6 col-xs-6">
+          <div className="col-md-12">
             <small className="calltoactn">Speak with us</small>
             <a href="tel:(877)514-4860" className="action-no clearfix pur">
               <span>(877) 514-4860</span>
-            </a>
-          </div>
-          <div className="col-md-6 col-xs-6">
-            <small className="calltoactn">Want to discuss?</small>
-            <a href="#" data-chat="" className="chat">
-              <span>Live Chat Now</span>
             </a>
           </div>
         </div>

@@ -24,14 +24,6 @@ export default function CallToAction() {
                       (877) 514-4860
                     </a>
                   </span>
-                </li>{" "}
-                <li>
-                  <span>
-                    Want to discuss?{" "}
-                    <a href="#" data-chat="" className="">
-                      Live Chat Now
-                    </a>
-                  </span>
                 </li>
               </ul>
               <a

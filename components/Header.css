@@ -5,7 +5,12 @@
 }
 
 #myHeader .logo img {
+  max-width: 180px;
   transition: max-width var(--header-motion);
+}
+
+#myHeader.sticky .logo img {
+  max-width: 150px;
 }
 
 /* A gradient cannot transition directly from background-image: none. */
@@ -55,7 +60,7 @@
   }
 
   #myHeader.sticky .logo img {
-    max-width: 200px;
+    max-width: 150px;
   }
 }
 

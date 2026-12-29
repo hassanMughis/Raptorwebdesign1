@@ -52,6 +52,10 @@ section.packages a.grad-btn:not(.bg-transprent):hover {
   background-color: var(--deep-blue);
 }
 
+.combo-pack-area {
+  margin: 96px auto 40px;
+}
+
 .cp-heading {
   background-image: var(--accent-gradient);
 }

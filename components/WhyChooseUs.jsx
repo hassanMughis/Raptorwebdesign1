@@ -25,14 +25,6 @@ export default function WhyChooseUs() {
                       (877) 514-4860
                     </a>
                   </span>
-                </li>{" "}
-                <li>
-                  <span>
-                    Want to discuss?{" "}
-                    <a href="#" data-chat="" className="textunderline">
-                      Live Chat Now
-                    </a>
-                  </span>
                 </li>
               </ul>
               <a
