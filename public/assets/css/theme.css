@@ -183,6 +183,9 @@ body .btn-blue:hover,
 .btn-brand:hover,
 .bnr-inpfild input[type="submit"]:hover,
 section.packages a.grad-btn:not(.bg-transprent):hover,
+section.packages a.grad-btn.bg-transprent:hover,
+.cp-buy-pack .order:hover,
+.cp-buy-pack .grad-btn:hover,
 a.btn.btn-outline.chat:hover,
 a.btn.btn-outline.black-out:hover,
 a.btn-1.goback,
@@ -196,6 +199,19 @@ a.btn-1.goback:hover {
   ) !important;
   border-color: transparent !important;
   color: white !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(64, 108, 232, 0.35);
+}
+
+.cp-buy-pack .order,
+.cp-buy-pack .grad-btn,
+section.packages a.grad-btn {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
 }
 
 .package-card.shadow h2,

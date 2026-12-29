@@ -4,7 +4,7 @@ export default function FooterCTA() {
   return (
     <section className="footer-cta-band">
       <img
-        src="/assets/images/raptor-mark.png"
+        src="/assets/images/raptor-mark.svg"
         alt=""
         aria-hidden="true"
         className="footer-cta-mark"

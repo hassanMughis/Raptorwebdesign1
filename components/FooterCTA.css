@@ -13,16 +13,14 @@
 
 .footer-cta-mark {
   position: absolute;
-  right: -70px;
+  right: 48px;
   top: 50%;
   transform: translateY(-50%) rotate(-8deg);
-  width: min(560px, 54vw);
+  width: min(400px, 40vw);
   height: auto;
   pointer-events: none;
   user-select: none;
-  opacity: 0.16;
-  mix-blend-mode: screen;
-  filter: drop-shadow(0 0 40px rgba(152, 180, 255, 0.35));
+  opacity: 0.12;
 }
 
 .footer-cta-inner {
